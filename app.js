@@ -10,11 +10,11 @@ console.log(`Danger Level: ${world.dangerLevel}`)
 console.log('')
 
 let hero = {
-    name: 'Aerin Shadowstep',
-    level: 3,
-    strength: 14,
-    agility: 18,
-    wisdom: 9
+	name: 'Aerin Shadowstep',
+	level: 3,
+	strength: 14,
+	agility: 18,
+	wisdom: 9
 }
 
 console.log('Before Training:', hero)
